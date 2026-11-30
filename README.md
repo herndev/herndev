@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
- - ⏩ [The Audacity of This B*tch is unparalleled! Seriously hoe?](http://9gag.com/gag/a6DmeM2)
- - 👉 [This girl was interviewed outside of a concert back in 1996, wonder where she&#39;s at now](http://9gag.com/gag/aRLwNd2)<!-- MEMES:END -->
+ - 💣 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)
+ - ⏩ [A grown woman](http://9gag.com/gag/a8ALNB6)
+ - 👉 [So dumb](http://9gag.com/gag/aBZR5K2)<!-- MEMES:END -->
 
 ---
 
