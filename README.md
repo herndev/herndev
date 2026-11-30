@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [South Korea&#39;s President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% &lpar;Yi Whan-woo/The Korea Times&rpar;](https://www.techmeme.com/261129/p20#a261129p20)
- - [Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 &lpar;Juro Osawa/The Information&rpar;](https://www.techmeme.com/261129/p19#a261129p19)
- - [A Google account ban just went viral and now the company is promising to make things right](https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/)<!-- TECH:END -->
+ - [Sources: Nvidia weighs board overhaul, either expanding or replacing current members, in response to criticism about the handling of Huang&#39;s ouster and affair &lpar;Rohan Goswami/@rogoswami&rpar;](https://www.techmeme.com/261130/p28#a261130p28)
+ - [Last Call for Black Friday iPad Deals &lpar;2026&rpar;: Save Up to $150](https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/)
+ - [Apple&#39;s 1TB M5 13-inch MacBook Air is $400 off for Cyber Monday, now $1,199](https://appleinsider.com/articles/26/11/30/apples-1tb-m5-13-inch-macbook-air-is-400-off-for-cyber-monday-now-1199?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
