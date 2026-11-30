@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Last call for Amazon&#39;s $599 MacBook Neo Black Friday deal](https://appleinsider.com/articles/26/11/28/last-call-for-amazons-599-macbook-neo-black-friday-deal?utm_source=rss)
- - [How the MATCH Act could backfire by barring ASML from its ~350 immersion scanners in China, letting rivals service and reverse engineer them, and hire its staff &lpar;LithoWar&rpar;](https://www.techmeme.com/261127/p16#a261127p16)
- - [We found 60-odd Black Friday deals we love for $100 or less](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)<!-- TECH:END -->
+ - [South Korea&#39;s President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% &lpar;Yi Whan-woo/The Korea Times&rpar;](https://www.techmeme.com/261129/p20#a261129p20)
+ - [Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 &lpar;Juro Osawa/The Information&rpar;](https://www.techmeme.com/261129/p19#a261129p19)
+ - [A Google account ban just went viral and now the company is promising to make things right](https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
