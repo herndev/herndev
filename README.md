@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: Nvidia weighs board overhaul, either expanding or replacing current members, in response to criticism about the handling of Huang&#39;s ouster and affair &lpar;Rohan Goswami/@rogoswami&rpar;](https://www.techmeme.com/261130/p28#a261130p28)
- - [Last Call for Black Friday iPad Deals &lpar;2026&rpar;: Save Up to $150](https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/)
- - [Apple&#39;s 1TB M5 13-inch MacBook Air is $400 off for Cyber Monday, now $1,199](https://appleinsider.com/articles/26/11/30/apples-1tb-m5-13-inch-macbook-air-is-400-off-for-cyber-monday-now-1199?utm_source=rss)<!-- TECH:END -->
+ - [One of the best PS2 emulators on Android just copied the PS2’s UI](https://www.androidauthority.com/armsx2-ps2-mode-emulator-3741558/)
+ - [South Korea&#39;s November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026 &lpar;Daniel Tudor/Financial Times&rpar;](https://www.techmeme.com/261201/p3#a261201p3)
+ - [Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia &lpar;Financial Times&rpar;](https://www.techmeme.com/261201/p2#a261201p2)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
