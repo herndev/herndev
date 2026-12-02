@@ -46,8 +46,8 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
- - ⏩ [I&#39;m gonna say it before even seeing the results `I love democracy`](http://9gag.com/gag/aXL0OnD)
+ - 💣 [The human . In police](http://9gag.com/gag/ae4j8Ob)
+ - ⏩ [In the hand](http://9gag.com/gag/aAQR9Ag)
  - 👉 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
 
 ---
