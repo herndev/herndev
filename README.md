@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [One of the best PS2 emulators on Android just copied the PS2’s UI](https://www.androidauthority.com/armsx2-ps2-mode-emulator-3741558/)
- - [South Korea&#39;s November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026 &lpar;Daniel Tudor/Financial Times&rpar;](https://www.techmeme.com/261201/p3#a261201p3)
- - [Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia &lpar;Financial Times&rpar;](https://www.techmeme.com/261201/p2#a261201p2)<!-- TECH:END -->
+ - [House lawmakers were unsatisfied with Nvidia CEO Jensen Huang&#39;s answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment &lpar;Ayah Ali-Ahmad/The Washington Sun&rpar;](https://www.techmeme.com/261201/p64#a261201p64)
+ - [Rep. Greg Meeks says Nvidia CEO Jensen Huang admitted under oath before Congress that some Nvidia AI chips were diverted to China, reversing years of denials &lpar;Vlad Savov/Bloomberg&rpar;](https://www.techmeme.com/261201/p63#a261201p63)
+ - [How to watch &#39;A Charlie Brown Christmas&#39; for free in 2026](https://appleinsider.com/articles/26/12/02/how-to-watch-a-charlie-brown-christmas-for-free-in-2026?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
