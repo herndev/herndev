@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [House lawmakers were unsatisfied with Nvidia CEO Jensen Huang&#39;s answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment &lpar;Ayah Ali-Ahmad/The Washington Sun&rpar;](https://www.techmeme.com/261201/p64#a261201p64)
- - [Rep. Greg Meeks says Nvidia CEO Jensen Huang admitted under oath before Congress that some Nvidia AI chips were diverted to China, reversing years of denials &lpar;Vlad Savov/Bloomberg&rpar;](https://www.techmeme.com/261201/p63#a261201p63)
- - [How to watch &#39;A Charlie Brown Christmas&#39; for free in 2026](https://appleinsider.com/articles/26/12/02/how-to-watch-a-charlie-brown-christmas-for-free-in-2026?utm_source=rss)<!-- TECH:END -->
+ - [Telegram announces a News feed, Dictator AI, and auto-translated messages](https://www.androidauthority.com/telegram-news-feed-dictator-ai-auto-translate-messages-3742419/)
+ - [A profile of Meta President Dina Powell McCormick, who helped Zuckerberg win Trump&#39;s favor but now faces congressional scrutiny of Meta&#39;s spending and AI plans &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261203/p1#a261203p1)
+ - [Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos &lpar;Samantha Kelly/Bloomberg&rpar;](https://www.techmeme.com/261202/p53#a261202p53)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
