@@ -47,8 +47,8 @@
 
 <!-- MEMES:START -->
  - 💣 [The human . In police](http://9gag.com/gag/ae4j8Ob)
- - ⏩ [In the hand](http://9gag.com/gag/aAQR9Ag)
- - 👉 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
+ - ⏩ [Say nothing about Loc Ness](http://9gag.com/gag/aQgPWnz)
+ - 👉 [Congrats Spain](http://9gag.com/gag/aAQR8K2)<!-- MEMES:END -->
 
 ---
 
