@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Maybe](http://9gag.com/gag/aK1wRdW)
- - ⏩ [The finished move](http://9gag.com/gag/aNLrxK6)
- - 👉 [Maybe](http://9gag.com/gag/aK1wRdW)<!-- MEMES:END -->
+ - 💣 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
+ - ⏩ [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)
+ - 👉 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)<!-- MEMES:END -->
 
 ---
 
