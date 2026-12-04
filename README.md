@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Australia&#39;s AirTrunk plans to invest ~$19B in new data centers in Japan, targeting ~900MW of additional compute capacity across Tokyo, Osaka, and regional Japan &lpar;Mayumi Negishi/Bloomberg&rpar;](https://www.techmeme.com/261204/p3#a261204p3)
- - [Disney Plus Discount Codes: 52% Off December 2026](https://www.wired.com/story/disney-plus-discounts/)
- - [Hoka Coupon Codes: 30% Off in December 2026](https://www.wired.com/story/hoka-coupon-code/)<!-- TECH:END -->
+ - [&#39;Widow&#39;s Bay&#39; and &#39;Margo&#39;s Got Money Troubles&#39; make AFI&#39;s top 10 shows of 2026](https://appleinsider.com/articles/26/12/04/widows-bay-and-margos-got-money-troubles-make-afis-top-10-shows-of-2026?utm_source=rss)
+ - [iPhone Neo video speculation is fun, but incredibly unlikely as envisioned](https://appleinsider.com/articles/26/12/04/iphone-neo-video-speculation-is-fun-but-incredibly-unlikely-as-envisioned?utm_source=rss)
+ - [Trump says he saw &quot;nothing criminal&quot; in Jensen Huang&#39;s testimony and wants the hearings to end, but whether Huang stays as CEO is &quot;up largely to the senators&quot; &lpar;Bloomberg&rpar;](https://www.techmeme.com/261204/p17#a261204p17)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
