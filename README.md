@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [&#39;Widow&#39;s Bay&#39; and &#39;Margo&#39;s Got Money Troubles&#39; make AFI&#39;s top 10 shows of 2026](https://appleinsider.com/articles/26/12/04/widows-bay-and-margos-got-money-troubles-make-afis-top-10-shows-of-2026?utm_source=rss)
- - [iPhone Neo video speculation is fun, but incredibly unlikely as envisioned](https://appleinsider.com/articles/26/12/04/iphone-neo-video-speculation-is-fun-but-incredibly-unlikely-as-envisioned?utm_source=rss)
- - [Trump says he saw &quot;nothing criminal&quot; in Jensen Huang&#39;s testimony and wants the hearings to end, but whether Huang stays as CEO is &quot;up largely to the senators&quot; &lpar;Bloomberg&rpar;](https://www.techmeme.com/261204/p17#a261204p17)<!-- TECH:END -->
+ - [Google AI Ultra users cry foul over 40% cut to usage limits](https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/)
+ - [TSMC Arizona fab is supplying 100 million chips in a year for Apple](https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple?utm_source=rss)
+ - [The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 &lpar;CNBC&rpar;](https://www.techmeme.com/261204/p39#a261204p39)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
