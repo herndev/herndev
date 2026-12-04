@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Telegram announces a News feed, Dictator AI, and auto-translated messages](https://www.androidauthority.com/telegram-news-feed-dictator-ai-auto-translate-messages-3742419/)
- - [A profile of Meta President Dina Powell McCormick, who helped Zuckerberg win Trump&#39;s favor but now faces congressional scrutiny of Meta&#39;s spending and AI plans &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261203/p1#a261203p1)
- - [Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos &lpar;Samantha Kelly/Bloomberg&rpar;](https://www.techmeme.com/261202/p53#a261202p53)<!-- TECH:END -->
+ - [Australia&#39;s AirTrunk plans to invest ~$19B in new data centers in Japan, targeting ~900MW of additional compute capacity across Tokyo, Osaka, and regional Japan &lpar;Mayumi Negishi/Bloomberg&rpar;](https://www.techmeme.com/261204/p3#a261204p3)
+ - [Disney Plus Discount Codes: 52% Off December 2026](https://www.wired.com/story/disney-plus-discounts/)
+ - [Hoka Coupon Codes: 30% Off in December 2026](https://www.wired.com/story/hoka-coupon-code/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
