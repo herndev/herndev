@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Exclusive: Android Auto’s long-awaited widgets are almost ready, and here’s how they work](https://www.androidauthority.com/android-auto-car-widgets-hands-on-setup-3743284/)
- - [Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M &lpar;Patrick Hatzis/FreightWaves&rpar;](https://www.techmeme.com/261206/p21#a261206p21)
- - [OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT&#39;s Dots agent in everyday life &lpar;Lee Jae-eun/CHOSUNBIZ&rpar;](https://www.techmeme.com/261206/p20#a261206p20)<!-- TECH:END -->
+ - [Garmin’s 43mm fenix 8 Sapphire is $250 off on Amazon](https://www.androidauthority.com/garmin-fenix-8-43mm-sapphire-deal-3743564/)
+ - [JBL Go 4 pocket speaker drops to a record low under $35](https://www.androidauthority.com/jbl-go-4-record-low-deal-3743560/)
+ - [Google’s Pixel 11 is $200 off and close to its record low](https://www.androidauthority.com/google-pixel-11-amazon-deal-3743562/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
