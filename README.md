@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)
- - ⏩ [The audacity](http://9gag.com/gag/aBZRqvx)
- - 👉 [The finished move](http://9gag.com/gag/aNLrxK6)<!-- MEMES:END -->
+ - 💣 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - ⏩ [The Houthis struck the Faisaliah Tower in Riyadh.](http://9gag.com/gag/a0o9v3Q)
+ - 👉 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
 
 ---
 
