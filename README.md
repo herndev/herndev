@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process &lpar;Zack Whittaker/TechCrunch&rpar;](https://www.techmeme.com/261204/p49#a261204p49)
- - [Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president &lpar;Alicia Diaz/Bloomberg&rpar;](https://www.techmeme.com/261204/p48#a261204p48)
- - [Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 &lpar;Abner Li/9to5Google&rpar;](https://www.techmeme.com/261204/p47#a261204p47)<!-- TECH:END -->
+ - [Exclusive: Android Auto’s long-awaited widgets are almost ready, and here’s how they work](https://www.androidauthority.com/android-auto-car-widgets-hands-on-setup-3743284/)
+ - [Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M &lpar;Patrick Hatzis/FreightWaves&rpar;](https://www.techmeme.com/261206/p21#a261206p21)
+ - [OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT&#39;s Dots agent in everyday life &lpar;Lee Jae-eun/CHOSUNBIZ&rpar;](https://www.techmeme.com/261206/p20#a261206p20)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
