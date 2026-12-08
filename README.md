@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Poll: Has Google’s December Pixel update fixed your Wi-Fi issues?](https://www.androidauthority.com/google-pixel-december-update-wi-fi-fix-3743788/)
- - [Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p1#a261208p1)
- - [Meta says it will no longer require government officials to sign NDAs for data center projects, joining Amazon and Microsoft, and has moved to end active NDAs &lpar;Eli Tan/New York Times&rpar;](https://www.techmeme.com/261207/p69#a261207p69)<!-- TECH:END -->
+ - [The UK AISI says Kimi K3.1 Pro matches Claude Mythos 5 on three new cyber ranges, the first time an open-weight model hit this level of offensive capability &lpar;AI Security Institute&rpar;](https://www.techmeme.com/261208/p32#a261208p32)
+ - [Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once &lpar;Google&rpar;](https://www.techmeme.com/261208/p31#a261208p31)
+ - [TP-Link’s Wi-Fi 7 USB adapter for PCs is 36% off](https://www.androidauthority.com/tp-link-wi-fi-7-usb-adapter-deal-3744097/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
