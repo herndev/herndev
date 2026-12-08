@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Garmin’s 43mm fenix 8 Sapphire is $250 off on Amazon](https://www.androidauthority.com/garmin-fenix-8-43mm-sapphire-deal-3743564/)
- - [JBL Go 4 pocket speaker drops to a record low under $35](https://www.androidauthority.com/jbl-go-4-record-low-deal-3743560/)
- - [Google’s Pixel 11 is $200 off and close to its record low](https://www.androidauthority.com/google-pixel-11-amazon-deal-3743562/)<!-- TECH:END -->
+ - [Poll: Has Google’s December Pixel update fixed your Wi-Fi issues?](https://www.androidauthority.com/google-pixel-december-update-wi-fi-fix-3743788/)
+ - [Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p1#a261208p1)
+ - [Meta says it will no longer require government officials to sign NDAs for data center projects, joining Amazon and Microsoft, and has moved to end active NDAs &lpar;Eli Tan/New York Times&rpar;](https://www.techmeme.com/261207/p69#a261207p69)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
