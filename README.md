@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - ⏩ [Collectors went extinct or what?](http://9gag.com/gag/abe553X)
- - 👉 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
+ - 💣 [That was not a microdose](http://9gag.com/gag/anOYXMz)
+ - ⏩ [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - 👉 [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)<!-- MEMES:END -->
 
 ---
 
