@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Same](http://9gag.com/gag/a8AWLp3)
- - ⏩ [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 👉 [Same](http://9gag.com/gag/a8AWLp3)<!-- MEMES:END -->
+ - 💣 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - ⏩ [Collectors went extinct or what?](http://9gag.com/gag/abe553X)
+ - 👉 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
 
 ---
 
