@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The UK AISI says Kimi K3.1 Pro matches Claude Mythos 5 on three new cyber ranges, the first time an open-weight model hit this level of offensive capability &lpar;AI Security Institute&rpar;](https://www.techmeme.com/261208/p32#a261208p32)
- - [Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once &lpar;Google&rpar;](https://www.techmeme.com/261208/p31#a261208p31)
- - [TP-Link’s Wi-Fi 7 USB adapter for PCs is 36% off](https://www.androidauthority.com/tp-link-wi-fi-7-usb-adapter-deal-3744097/)<!-- TECH:END -->
+ - [How security analysts are using AI to detect the &quot;shadow fleet&quot; of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap &lpar;Ellie Zolfagharifard/BBC&rpar;](https://www.techmeme.com/261208/p67#a261208p67)
+ - [Children&#39;s &amp; Family Emmy Awards give Apple TV a record 32 nominations](https://appleinsider.com/articles/26/12/09/childrens-family-emmy-awards-give-apple-tv-a-record-32-nominations?utm_source=rss)
+ - [The House&#39;s annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p66#a261208p66)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
