@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How security analysts are using AI to detect the &quot;shadow fleet&quot; of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap &lpar;Ellie Zolfagharifard/BBC&rpar;](https://www.techmeme.com/261208/p67#a261208p67)
- - [Children&#39;s &amp; Family Emmy Awards give Apple TV a record 32 nominations](https://appleinsider.com/articles/26/12/09/childrens-family-emmy-awards-give-apple-tv-a-record-32-nominations?utm_source=rss)
- - [The House&#39;s annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p66#a261208p66)<!-- TECH:END -->
+ - [Save $197 on the ONOAYO ONO5 Pro 2.0 for backyard movie nights](https://www.androidauthority.com/onoayo-ono5-pro-2-0-projector-amazon-deal-3744699/)
+ - [Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 &lpar;Pew Research Center&rpar;](https://www.techmeme.com/261209/p32#a261209p32)
+ - [JBL Flip 6 drops to $84.95, its lowest price in months](https://www.androidauthority.com/jbl-flip-6-deal-amazon-3744668/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
