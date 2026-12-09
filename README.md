@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - ⏩ [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 👉 [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)<!-- MEMES:END -->
+ - 💣 [Guess what he did](http://9gag.com/gag/anOYXoz)
+ - ⏩ [That was not a microdose](http://9gag.com/gag/anOYXMz)
+ - 👉 [He did ask her several times](http://9gag.com/gag/aK1zgeb)<!-- MEMES:END -->
 
 ---
 
