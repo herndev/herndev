@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Save $197 on the ONOAYO ONO5 Pro 2.0 for backyard movie nights](https://www.androidauthority.com/onoayo-ono5-pro-2-0-projector-amazon-deal-3744699/)
- - [Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 &lpar;Pew Research Center&rpar;](https://www.techmeme.com/261209/p32#a261209p32)
- - [JBL Flip 6 drops to $84.95, its lowest price in months](https://www.androidauthority.com/jbl-flip-6-deal-amazon-3744668/)<!-- TECH:END -->
+ - [NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon&#39;s hiring of delivery workers in the city &lpar;New York Times&rpar;](https://www.techmeme.com/261210/p4#a261210p4)
+ - [Spotify could make moving music to another speaker easier with Android’s Live Updates](https://www.androidauthority.com/spotify-live-updates-device-suggestions-3744901/)
+ - [Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261210/p3#a261210p3)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
