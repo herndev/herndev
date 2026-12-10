@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Wtf just happened??](http://9gag.com/gag/aD70m0B)
- - ⏩ [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 👉 [Wtf just happened??](http://9gag.com/gag/aD70m0B)<!-- MEMES:END -->
+ - 💣 [Go sports girl !!](http://9gag.com/gag/amWX8bo)
+ - ⏩ [Go sports girl !!](http://9gag.com/gag/amWX8bo)
+ - 👉 [Go sports girl !!](http://9gag.com/gag/amWX8bo)<!-- MEMES:END -->
 
 ---
 
