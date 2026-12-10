@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - ⏩ [1 year old kid ran into his swinging hand](http://9gag.com/gag/a3GYdmQ)
- - 👉 [He did ask her several times](http://9gag.com/gag/aK1zgeb)<!-- MEMES:END -->
+ - 💣 [Wtf just happened??](http://9gag.com/gag/aD70m0B)
+ - ⏩ [That was not a microdose](http://9gag.com/gag/anOYXMz)
+ - 👉 [Wtf just happened??](http://9gag.com/gag/aD70m0B)<!-- MEMES:END -->
 
 ---
 
