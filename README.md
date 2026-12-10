@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon&#39;s hiring of delivery workers in the city &lpar;New York Times&rpar;](https://www.techmeme.com/261210/p4#a261210p4)
- - [Spotify could make moving music to another speaker easier with Android’s Live Updates](https://www.androidauthority.com/spotify-live-updates-device-suggestions-3744901/)
- - [Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261210/p3#a261210p3)<!-- TECH:END -->
+ - [Check out this Apple TV inspired miniature winter village](https://appleinsider.com/articles/26/12/10/check-out-this-apple-tv-inspired-miniature-winter-village?utm_source=rss)
+ - [Your Fitbit Air is getting tracking for 12 more sports, including football, soccer, and cricket](https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/)
+ - [Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse](https://www.cnet.com/tech/services-and-software/roundup-new-ai-features-gemini-claude-duet-chatgpt-muse/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
