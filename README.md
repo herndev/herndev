@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Check out this Apple TV inspired miniature winter village](https://appleinsider.com/articles/26/12/10/check-out-this-apple-tv-inspired-miniature-winter-village?utm_source=rss)
- - [Your Fitbit Air is getting tracking for 12 more sports, including football, soccer, and cricket](https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/)
- - [Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse](https://www.cnet.com/tech/services-and-software/roundup-new-ai-features-gemini-claude-duet-chatgpt-muse/)<!-- TECH:END -->
+ - [OpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics &lpar;Eduardo Baptista/Reuters&rpar;](https://www.techmeme.com/261211/p4#a261211p4)
+ - [This Chinese ‘Copycat’ EV Is Banned From Europe](https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/)
+ - [Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back](https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
