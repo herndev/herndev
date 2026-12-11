@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Go sports girl !!](http://9gag.com/gag/amWX8bo)
- - ⏩ [Go sports girl !!](http://9gag.com/gag/amWX8bo)
- - 👉 [Go sports girl !!](http://9gag.com/gag/amWX8bo)<!-- MEMES:END -->
+ - 💣 [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
+ - ⏩ [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
+ - 👉 [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)<!-- MEMES:END -->
 
 ---
 
