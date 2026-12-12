@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [OpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics &lpar;Eduardo Baptista/Reuters&rpar;](https://www.techmeme.com/261211/p4#a261211p4)
- - [This Chinese ‘Copycat’ EV Is Banned From Europe](https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/)
- - [Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back](https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/)<!-- TECH:END -->
+ - [Today’s NYT Mini Crossword Answers for Saturday, Dec. 12](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-12-2026/)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 12, #810](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-12-puzzle-810/)
+ - [Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn&#39;t finalized; Iconiq closed a $5.75B fund in 2024, its largest ever &lpar;Natasha Mascarenhas/Bloomberg&rpar;](https://www.techmeme.com/261211/p42#a261211p42)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
