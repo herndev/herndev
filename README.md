@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
- - ⏩ [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
- - 👉 [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)<!-- MEMES:END -->
+ - 💣 [Just wondering\u2026](http://9gag.com/gag/aBZKw92)
+ - ⏩ [Honesty is the best policy](http://9gag.com/gag/axWNDXn)
+ - 👉 [Age is just..](http://9gag.com/gag/arWpKA7)<!-- MEMES:END -->
 
 ---
 
