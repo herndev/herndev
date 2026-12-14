@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Just wondering\u2026](http://9gag.com/gag/aBZKw92)
- - ⏩ [Honesty is the best policy](http://9gag.com/gag/axWNDXn)
- - 👉 [Age is just..](http://9gag.com/gag/arWpKA7)<!-- MEMES:END -->
+ - 💣 [Hawaiian man](http://9gag.com/gag/aEMwYOp)
+ - ⏩ [Hawaiian man](http://9gag.com/gag/aEMwYOp)
+ - 👉 [Hawaiian man](http://9gag.com/gag/aEMwYOp)<!-- MEMES:END -->
 
 ---
 
