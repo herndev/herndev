@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Mini Crossword Answers for Saturday, Dec. 12](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-12-2026/)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 12, #810](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-12-puzzle-810/)
- - [Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn&#39;t finalized; Iconiq closed a $5.75B fund in 2024, its largest ever &lpar;Natasha Mascarenhas/Bloomberg&rpar;](https://www.techmeme.com/261211/p42#a261211p42)<!-- TECH:END -->
+ - [Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented &quot;tribal knowledge&quot; from aging manufacturing workforces &lpar;John Keilman/Wall Street Journal&rpar;](https://www.techmeme.com/261214/p14#a261214p14)
+ - [What are ChatGPT Dots, and how do you actually use them?](https://www.androidauthority.com/chatgpt-dots-explained-3746009/)
+ - [The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump](https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
