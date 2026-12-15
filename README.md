@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented &quot;tribal knowledge&quot; from aging manufacturing workforces &lpar;John Keilman/Wall Street Journal&rpar;](https://www.techmeme.com/261214/p14#a261214p14)
- - [What are ChatGPT Dots, and how do you actually use them?](https://www.androidauthority.com/chatgpt-dots-explained-3746009/)
- - [The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump](https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/)<!-- TECH:END -->
+ - [Samsung Galaxy Tab Active 6 with removable battery inches closer to US launch](https://www.androidauthority.com/galaxy-tab-active-6-fcc-certification-3746547/)
+ - [Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share &lpar;Alexander Lee/GamesBeat&rpar;](https://www.techmeme.com/261215/p8#a261215p8)
+ - [Facer Imagine can turn your ideas into watch faces on Wear OS, watchOS, RTOS, and even Tizen](https://www.androidauthority.com/facer-imagine-ai-custom-watch-faces-3746517/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
