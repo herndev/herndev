@@ -47,8 +47,8 @@
 
 <!-- MEMES:START -->
  - 💣 [Hawaiian man](http://9gag.com/gag/aEMwYOp)
- - ⏩ [Hawaiian man](http://9gag.com/gag/aEMwYOp)
- - 👉 [Hawaiian man](http://9gag.com/gag/aEMwYOp)<!-- MEMES:END -->
+ - ⏩ [Good movie](http://9gag.com/gag/az5bqBz)
+ - 👉 [Karma](http://9gag.com/gag/aRLQjNB)<!-- MEMES:END -->
 
 ---
 
