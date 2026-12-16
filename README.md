@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Samsung Galaxy Tab Active 6 with removable battery inches closer to US launch](https://www.androidauthority.com/galaxy-tab-active-6-fcc-certification-3746547/)
- - [Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share &lpar;Alexander Lee/GamesBeat&rpar;](https://www.techmeme.com/261215/p8#a261215p8)
- - [Facer Imagine can turn your ideas into watch faces on Wear OS, watchOS, RTOS, and even Tizen](https://www.androidauthority.com/facer-imagine-ai-custom-watch-faces-3746517/)<!-- TECH:END -->
+ - [Report: China&#39;s PLA tried to acquire Nvidia chips for 304 projects between June 2023 and September 2026; 64 requests involved hardware under US restrictions &lpar;Josh Boswell/CBS News&rpar;](https://www.techmeme.com/261215/p56#a261215p56)
+ - [The subscription economy is taxing us all, and there&#39;s no way to opt out](https://appleinsider.com/articles/26/12/16/the-subscription-economy-is-taxing-us-all-and-theres-no-way-to-opt-out?utm_source=rss)
+ - [Apple Savings interest rate increases to 3.75% APY](https://appleinsider.com/articles/26/12/16/apple-savings-interest-rate-increases-to-375-apy?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
