@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [WWYD?](http://9gag.com/gag/aPxvjgP)
- - ⏩ [...](http://9gag.com/gag/anOY5m5)
- - 👉 [Time to go public *Repost &#39;22?](http://9gag.com/gag/aK1zjwj)<!-- MEMES:END -->
+ - 💣 [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)
+ - ⏩ [WWYD?](http://9gag.com/gag/aPxvjgP)
+ - 👉 [If money wasn&#39;t an issue, where would you rather spend the rest of your life?](http://9gag.com/gag/aLLKwnV)<!-- MEMES:END -->
 
 ---
 
