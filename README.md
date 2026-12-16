@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online &lpar;Katie Tarasov/CNBC&rpar;](https://www.techmeme.com/261216/p47#a261216p47)
- - [Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO &lpar;Reuters&rpar;](https://www.techmeme.com/261216/p46#a261216p46)
- - [Twelve South’s PowerCord 30W USB-C charger is half off](https://www.androidauthority.com/twelve-south-powercord-deal-3747273/)<!-- TECH:END -->
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Thursday, Dec. 17, #815](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-17-puzzle-815/)
+ - [Google backs down and lets schools turn AI off after $1 billion settlement](https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/)
+ - [Google releases Android 17 QPR3 Beta 6 with fixes for replying in notifications and more](https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
