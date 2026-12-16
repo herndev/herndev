@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Hawaiian man](http://9gag.com/gag/aEMwYOp)
- - ⏩ [Good movie](http://9gag.com/gag/az5bqBz)
- - 👉 [Karma](http://9gag.com/gag/aRLQjNB)<!-- MEMES:END -->
+ - 💣 [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)
+ - ⏩ [22-Year-Old Teacher Arrested After Having S*x With 17-Year-Old Boy For 3.5 Hours While Husband Was Out Hunting](http://9gag.com/gag/avW08K5)
+ - 👉 [Time to go public *Repost &#39;22?](http://9gag.com/gag/aK1zjwj)<!-- MEMES:END -->
 
 ---
 
