@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Report: China&#39;s PLA tried to acquire Nvidia chips for 304 projects between June 2023 and September 2026; 64 requests involved hardware under US restrictions &lpar;Josh Boswell/CBS News&rpar;](https://www.techmeme.com/261215/p56#a261215p56)
- - [The subscription economy is taxing us all, and there&#39;s no way to opt out](https://appleinsider.com/articles/26/12/16/the-subscription-economy-is-taxing-us-all-and-theres-no-way-to-opt-out?utm_source=rss)
- - [Apple Savings interest rate increases to 3.75% APY](https://appleinsider.com/articles/26/12/16/apple-savings-interest-rate-increases-to-375-apy?utm_source=rss)<!-- TECH:END -->
+ - [Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online &lpar;Katie Tarasov/CNBC&rpar;](https://www.techmeme.com/261216/p47#a261216p47)
+ - [Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO &lpar;Reuters&rpar;](https://www.techmeme.com/261216/p46#a261216p46)
+ - [Twelve South’s PowerCord 30W USB-C charger is half off](https://www.androidauthority.com/twelve-south-powercord-deal-3747273/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
