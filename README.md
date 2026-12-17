@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people&#39;s lips from video footage, and more &lpar;Robert Hart/The Verge&rpar;](https://www.techmeme.com/261217/p55#a261217p55)
- - [Motorola’s next Moto G Power gets exposed in new leak](https://www.androidauthority.com/moto-g-power-2027-images-3747823/)
- - [Internal memo: Chief Product Officer Chris Cox lays out Meta&#39;s 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents &lpar;Jyoti Mann/The Information&rpar;](https://www.techmeme.com/261217/p54#a261217p54)<!-- TECH:END -->
+ - [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon)
+ - [A family sues SpaceX, alleging Grok fueled a man&#39;s betting addiction and then gave him suicide instructions; it&#39;s the first known wrongful death suit over Grok &lpar;Julie Jargon/Wall Street Journal&rpar;](https://www.techmeme.com/261217/p63#a261217p63)
+ - [Android 18 Beta 2 prepares new Pixel HiLight functionality, tools for forgotten PINs, and more](https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
