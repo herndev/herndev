@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261216/p72#a261216p72)
- - [$119 lab test for Apple Health from Quest Diagnostics Labs now available](https://appleinsider.com/articles/26/12/17/119-lab-test-for-apple-health-from-quest-diagnostics-labs-now-available?utm_source=rss)
- - [A State Department memo in June warned of &quot;industrial-scale&quot; AI chip diversion to China worth $1.2B+; source: Commerce &quot;took no action&quot; on 12 flagged companies &lpar;Josh Boswell/CBS News&rpar;](https://www.techmeme.com/261216/p71#a261216p71)<!-- TECH:END -->
+ - [Microsoft says an internal security scan triggered a dormant bug that caused Sunday&#39;s Azure outage, disrupting flights, school software, and business apps &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/261217/p14#a261217p14)
+ - [Link to Windows could get a more convenient, Bluetooth-first setup flow for Android](https://www.androidauthority.com/microsoft-link-to-windows-bluetooth-first-setup-android-apk-teardown-3747555/)
+ - [Google Discover has stopped working on third-party Android launchers](https://www.androidauthority.com/google-discover-third-party-launchers-3747198/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
