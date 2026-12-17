@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Thursday, Dec. 17, #815](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-17-puzzle-815/)
- - [Google backs down and lets schools turn AI off after $1 billion settlement](https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/)
- - [Google releases Android 17 QPR3 Beta 6 with fixes for replying in notifications and more](https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/)<!-- TECH:END -->
+ - [Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261216/p72#a261216p72)
+ - [$119 lab test for Apple Health from Quest Diagnostics Labs now available](https://appleinsider.com/articles/26/12/17/119-lab-test-for-apple-health-from-quest-diagnostics-labs-now-available?utm_source=rss)
+ - [A State Department memo in June warned of &quot;industrial-scale&quot; AI chip diversion to China worth $1.2B+; source: Commerce &quot;took no action&quot; on 12 flagged companies &lpar;Josh Boswell/CBS News&rpar;](https://www.techmeme.com/261216/p71#a261216p71)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
