@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Patched iPhone flaw let apps access the camera without the privacy indicator](https://appleinsider.com/articles/26/12/17/patched-iphone-flaw-let-apps-access-the-camera-without-the-privacy-indicator?utm_source=rss)
- - [Ring Spotlight Cam Plus is 53% off at a new record low](https://www.androidauthority.com/ring-spotlight-cam-plus-deal-3747724/)
- - [Logitech’s Astro A50 X headset is 25% off for multi-console gamers](https://www.androidauthority.com/logitech-g-astro-a50-x-deal-3747722/)<!-- TECH:END -->
+ - [Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people&#39;s lips from video footage, and more &lpar;Robert Hart/The Verge&rpar;](https://www.techmeme.com/261217/p55#a261217p55)
+ - [Motorola’s next Moto G Power gets exposed in new leak](https://www.androidauthority.com/moto-g-power-2027-images-3747823/)
+ - [Internal memo: Chief Product Officer Chris Cox lays out Meta&#39;s 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents &lpar;Jyoti Mann/The Information&rpar;](https://www.techmeme.com/261217/p54#a261217p54)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
