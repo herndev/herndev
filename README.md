@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Microsoft says an internal security scan triggered a dormant bug that caused Sunday&#39;s Azure outage, disrupting flights, school software, and business apps &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/261217/p14#a261217p14)
- - [Link to Windows could get a more convenient, Bluetooth-first setup flow for Android](https://www.androidauthority.com/microsoft-link-to-windows-bluetooth-first-setup-android-apk-teardown-3747555/)
- - [Google Discover has stopped working on third-party Android launchers](https://www.androidauthority.com/google-discover-third-party-launchers-3747198/)<!-- TECH:END -->
+ - [Patched iPhone flaw let apps access the camera without the privacy indicator](https://appleinsider.com/articles/26/12/17/patched-iphone-flaw-let-apps-access-the-camera-without-the-privacy-indicator?utm_source=rss)
+ - [Ring Spotlight Cam Plus is 53% off at a new record low](https://www.androidauthority.com/ring-spotlight-cam-plus-deal-3747724/)
+ - [Logitech’s Astro A50 X headset is 25% off for multi-console gamers](https://www.androidauthority.com/logitech-g-astro-a50-x-deal-3747722/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
