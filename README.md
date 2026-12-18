@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power &lpar;Theo Baker/The San Francisco Standard&rpar;](https://www.techmeme.com/261218/p7#a261218p7)
- - [AAWireless Nexus and Nano hands-on: Wireless Android Auto has never been this tiny &lpar;or easy&rpar;](https://www.androidauthority.com/aawireless-nexus-nano-hands-on-3747958/)
- - [A Fusion Company Put Its Power Plant Design Through Peer Review](https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/)<!-- TECH:END -->
+ - [Baseus BC2s LDAC clip-on earbuds hit a record low at 45% off](https://www.androidauthority.com/baseus-bc2s-clip-on-earbuds-deal-3748397/)
+ - [Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more &lpar;Sabrina Ortiz/The Deep View&rpar;](https://www.techmeme.com/261218/p20#a261218p20)
+ - [OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p19#a261218p19)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
