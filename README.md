@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261217/p67#a261217p67)
- - [The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them &lpar;Leah Nylen/Bloomberg&rpar;](https://www.techmeme.com/261217/p66#a261217p66)
- - [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)<!-- TECH:END -->
+ - [At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power &lpar;Theo Baker/The San Francisco Standard&rpar;](https://www.techmeme.com/261218/p7#a261218p7)
+ - [AAWireless Nexus and Nano hands-on: Wireless Android Auto has never been this tiny &lpar;or easy&rpar;](https://www.androidauthority.com/aawireless-nexus-nano-hands-on-3747958/)
+ - [A Fusion Company Put Its Power Plant Design Through Peer Review](https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
