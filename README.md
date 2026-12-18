@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Baseus BC2s LDAC clip-on earbuds hit a record low at 45% off](https://www.androidauthority.com/baseus-bc2s-clip-on-earbuds-deal-3748397/)
- - [Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more &lpar;Sabrina Ortiz/The Deep View&rpar;](https://www.techmeme.com/261218/p20#a261218p20)
- - [OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p19#a261218p19)<!-- TECH:END -->
+ - [Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261218/p33#a261218p33)
+ - [Android 18 could make it easier to see which system apps work together](https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/)
+ - [ChatGPT’s new voice model can see, listen, and talk to you at the same time](https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
