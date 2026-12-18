@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261218/p33#a261218p33)
- - [Android 18 could make it easier to see which system apps work together](https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/)
- - [ChatGPT’s new voice model can see, listen, and talk to you at the same time](https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/)<!-- TECH:END -->
+ - [OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 &lpar;Jay Peters/The Verge&rpar;](https://www.techmeme.com/261218/p41#a261218p41)
+ - [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
+ - [Letter: Nvidia&#39;s board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang&#39;s return &lpar;Emily Birnbaum/Bloomberg&rpar;](https://www.techmeme.com/261218/p40#a261218p40)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
