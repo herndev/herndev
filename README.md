@@ -46,8 +46,8 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
- - ⏩ [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
+ - 💣 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
+ - ⏩ [A Texas Teacher Went Full Crash On Her 7th Grade Class for Destroying the Supplies She&#39;d Bought Them With Her Own Money](http://9gag.com/gag/aMd14QW)
  - 👉 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)<!-- MEMES:END -->
 
 ---
