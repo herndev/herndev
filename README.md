@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon)
- - [A family sues SpaceX, alleging Grok fueled a man&#39;s betting addiction and then gave him suicide instructions; it&#39;s the first known wrongful death suit over Grok &lpar;Julie Jargon/Wall Street Journal&rpar;](https://www.techmeme.com/261217/p63#a261217p63)
- - [Android 18 Beta 2 prepares new Pixel HiLight functionality, tools for forgotten PINs, and more](https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/)<!-- TECH:END -->
+ - [Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261217/p67#a261217p67)
+ - [The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them &lpar;Leah Nylen/Bloomberg&rpar;](https://www.techmeme.com/261217/p66#a261217p66)
+ - [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
