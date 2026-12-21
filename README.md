@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
- - ⏩ [Is it A or B?](http://9gag.com/gag/amWXg3V)
- - 👉 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)<!-- MEMES:END -->
+ - 💣 [Dew it](http://9gag.com/gag/aEMw0Ax)
+ - ⏩ [Before and after opening](http://9gag.com/gag/a8AW6m3)
+ - 👉 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)<!-- MEMES:END -->
 
 ---
 
