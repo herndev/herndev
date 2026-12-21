@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 &lpar;Jay Peters/The Verge&rpar;](https://www.techmeme.com/261218/p41#a261218p41)
- - [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
- - [Letter: Nvidia&#39;s board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang&#39;s return &lpar;Emily Birnbaum/Bloomberg&rpar;](https://www.techmeme.com/261218/p40#a261218p40)<!-- TECH:END -->
+ - [OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; &lpar;Richard Lawler/The Verge&rpar;](https://www.techmeme.com/261220/p25#a261220p25)
+ - [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
+ - [Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M &lpar;Chris Metinko/Axios&rpar;](https://www.techmeme.com/261220/p24#a261220p24)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
