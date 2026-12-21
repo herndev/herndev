@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth &lpar;Jagmeet Singh/TechCrunch&rpar;](https://www.techmeme.com/261221/p13#a261221p13)
- - [Gloom grips China&#39;s AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks &lpar;Eleanor Olcott/Financial Times&rpar;](https://www.techmeme.com/261221/p12#a261221p12)
- - [After the EU, Japan wants to open up iPhone notifications, fast pairing to third-party smartwatches](https://www.androidauthority.com/japan-iphone-notifications-third-party-smartwatches-3748607/)<!-- TECH:END -->
+ - [Apple releases incremental updates for iOS 27.3.1, macOS 27.3.1](https://appleinsider.com/articles/26/12/21/apple-releases-incremental-updates-for-ios-2731-macos-2731?utm_source=rss)
+ - [Anthropic updates Claude&#39;s constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels &lpar;Anhata Rooprai/Reuters&rpar;](https://www.techmeme.com/261221/p35#a261221p35)
+ - [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
