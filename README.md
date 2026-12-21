@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; &lpar;Richard Lawler/The Verge&rpar;](https://www.techmeme.com/261220/p25#a261220p25)
- - [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
- - [Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M &lpar;Chris Metinko/Axios&rpar;](https://www.techmeme.com/261220/p24#a261220p24)<!-- TECH:END -->
+ - [Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth &lpar;Jagmeet Singh/TechCrunch&rpar;](https://www.techmeme.com/261221/p13#a261221p13)
+ - [Gloom grips China&#39;s AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks &lpar;Eleanor Olcott/Financial Times&rpar;](https://www.techmeme.com/261221/p12#a261221p12)
+ - [After the EU, Japan wants to open up iPhone notifications, fast pairing to third-party smartwatches](https://www.androidauthority.com/japan-iphone-notifications-third-party-smartwatches-3748607/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
