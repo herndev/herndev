@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept&#39;s Signal tip line for months &lpar;Hewa&rpar;](https://www.techmeme.com/261221/p48#a261221p48)
- - [Terramaster D4-320U review: Space-efficient storage for racks](https://appleinsider.com/articles/26/12/22/terramaster-d4-320u-review-space-efficient-storage-for-racks?utm_source=rss)
- - [Epic Games’ Terms of Service Change: AI Hypocrisy or Savvy IP Protection?](https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/)<!-- TECH:END -->
+ - [Samsung brings Galaxy Watch 9 features to the Galaxy Watch 6 with stable One UI 9 Watch](https://www.androidauthority.com/galaxy-watch-6-one-ui-9-watch-wear-os-7-stable-update-3749028/)
+ - [Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong &lpar;New York Times&rpar;](https://www.techmeme.com/261222/p6#a261222p6)
+ - [New leak says HONOR could soon follow Apple, Google, HMD with MagSafe-style wireless charging](https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
