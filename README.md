@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple releases incremental updates for iOS 27.3.1, macOS 27.3.1](https://appleinsider.com/articles/26/12/21/apple-releases-incremental-updates-for-ios-2731-macos-2731?utm_source=rss)
- - [Anthropic updates Claude&#39;s constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels &lpar;Anhata Rooprai/Reuters&rpar;](https://www.techmeme.com/261221/p35#a261221p35)
- - [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)<!-- TECH:END -->
+ - [An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept&#39;s Signal tip line for months &lpar;Hewa&rpar;](https://www.techmeme.com/261221/p48#a261221p48)
+ - [Terramaster D4-320U review: Space-efficient storage for racks](https://appleinsider.com/articles/26/12/22/terramaster-d4-320u-review-space-efficient-storage-for-racks?utm_source=rss)
+ - [Epic Games’ Terms of Service Change: AI Hypocrisy or Savvy IP Protection?](https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
