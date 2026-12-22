@@ -47,7 +47,7 @@
 
 <!-- MEMES:START -->
  - 💣 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - ⏩ [Getting tired of this](http://9gag.com/gag/aPxvPeB)
+ - ⏩ [Would you rather live in a world without AI?](http://9gag.com/gag/a9zdv3K)
  - 👉 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)<!-- MEMES:END -->
 
 ---
