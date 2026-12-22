@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Samsung brings Galaxy Watch 9 features to the Galaxy Watch 6 with stable One UI 9 Watch](https://www.androidauthority.com/galaxy-watch-6-one-ui-9-watch-wear-os-7-stable-update-3749028/)
- - [Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong &lpar;New York Times&rpar;](https://www.techmeme.com/261222/p6#a261222p6)
- - [New leak says HONOR could soon follow Apple, Google, HMD with MagSafe-style wireless charging](https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/)<!-- TECH:END -->
+ - [Nothing Headphone 1 is a great travel companion with $130 off](https://www.androidauthority.com/nothing-headphone-1-price-drop-3749331/)
+ - [Aurora Silicon beta brings Linux to every Apple Silicon generation](https://appleinsider.com/articles/26/12/22/aurora-silicon-beta-brings-linux-to-every-apple-silicon-generation?utm_source=rss)
+ - [On a podcast, Jensen Huang says he worked with Nvidia&#39;s board to create a succession plan with an &quot;interim chief operating team&quot; if he is &quot;hit by a bus&quot; &lpar;Bloomberg&rpar;](https://www.techmeme.com/261222/p30#a261222p30)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
