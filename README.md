@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Nothing Headphone 1 is a great travel companion with $130 off](https://www.androidauthority.com/nothing-headphone-1-price-drop-3749331/)
- - [Aurora Silicon beta brings Linux to every Apple Silicon generation](https://appleinsider.com/articles/26/12/22/aurora-silicon-beta-brings-linux-to-every-apple-silicon-generation?utm_source=rss)
- - [On a podcast, Jensen Huang says he worked with Nvidia&#39;s board to create a succession plan with an &quot;interim chief operating team&quot; if he is &quot;hit by a bus&quot; &lpar;Bloomberg&rpar;](https://www.techmeme.com/261222/p30#a261222p30)<!-- TECH:END -->
+ - [Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China &lpar;New York Times&rpar;](https://www.techmeme.com/261222/p41#a261222p41)
+ - [Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach](https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide/)
+ - [Too many devices on your Wi-Fi? The eero Pro 7 is 25% off](https://www.androidauthority.com/eero-pro-7-deal-3749469/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
