@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - ⏩ [Would you rather live in a world without AI?](http://9gag.com/gag/a9zdv3K)
- - 👉 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)<!-- MEMES:END -->
+ - 💣 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - ⏩ [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 👉 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)<!-- MEMES:END -->
 
 ---
 
