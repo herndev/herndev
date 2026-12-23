@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China &lpar;New York Times&rpar;](https://www.techmeme.com/261222/p41#a261222p41)
- - [Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach](https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide/)
- - [Too many devices on your Wi-Fi? The eero Pro 7 is 25% off](https://www.androidauthority.com/eero-pro-7-deal-3749469/)<!-- TECH:END -->
+ - [An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president &lpar;ProPublica&rpar;](https://www.techmeme.com/261222/p50#a261222p50)
+ - [Bitcoin and Zcash surge after Anthropic published &quot;rough notes&quot; on cryptography, including a Claude review of a proposed post-quantum upgrade for Bitcoin &lpar;Muyao Shen/Bloomberg&rpar;](https://www.techmeme.com/261222/p49#a261222p49)
+ - [Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants &lpar;Washington Post&rpar;](https://www.techmeme.com/261222/p48#a261222p48)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
