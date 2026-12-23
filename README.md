@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 💣 [Nothing new](http://9gag.com/gag/aLLKGbA)
  - ⏩ [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
- - 👉 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)<!-- MEMES:END -->
+ - 👉 [Yes indeed](http://9gag.com/gag/aK1zvKO)<!-- MEMES:END -->
 
 ---
 
