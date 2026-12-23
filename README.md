@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [iPhone Duo 2 rumored to get iPhone 18 Pro-like camera island](https://appleinsider.com/articles/26/12/23/iphone-duo-2-rumored-to-get-iphone-18-pro-like-camera-island?utm_source=rss)
- - [TCL’s 85-inch A400U art TV is $499 off with an on-page coupon](https://www.androidauthority.com/tcl-85-inch-a400u-tv-deal-3749765/)
- - [Stop Falling for AI Photos: Google’s SynthID Spots AI-Generated Slop](https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/)<!-- TECH:END -->
+ - [How to use SteamCMD to install game servers using macOS Terminal](https://appleinsider.com/inside/macos/tips/how-to-use-steamcmd-to-install-game-servers-using-macos-terminal?utm_source=rss)
+ - [YouTube users report endless buffering and painfully low video quality](https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/)
+ - [The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
