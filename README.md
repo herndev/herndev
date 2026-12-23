@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Nothing new](http://9gag.com/gag/aLLKGbA)
- - ⏩ [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
- - 👉 [Yes indeed](http://9gag.com/gag/aK1zvKO)<!-- MEMES:END -->
+ - 💣 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)
+ - ⏩ [Yes indeed](http://9gag.com/gag/aK1zvKO)
+ - 👉 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)<!-- MEMES:END -->
 
 ---
 
