@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Q&amp;A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more &lpar;Dwarkesh Patel/Dwarkesh Podcast&rpar;](https://www.techmeme.com/261223/p4#a261223p4)
- - [Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom &lpar;Financial Times&rpar;](https://www.techmeme.com/261223/p3#a261223p3)
- - [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)<!-- TECH:END -->
+ - [iPhone Duo 2 rumored to get iPhone 18 Pro-like camera island](https://appleinsider.com/articles/26/12/23/iphone-duo-2-rumored-to-get-iphone-18-pro-like-camera-island?utm_source=rss)
+ - [TCL’s 85-inch A400U art TV is $499 off with an on-page coupon](https://www.androidauthority.com/tcl-85-inch-a400u-tv-deal-3749765/)
+ - [Stop Falling for AI Photos: Google’s SynthID Spots AI-Generated Slop](https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
