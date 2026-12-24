@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Someone got macOS running on an Oppo tablet](https://appleinsider.com/articles/26/12/24/someone-got-macos-running-on-an-oppo-tablet?utm_source=rss)
- - [How HomeView could deliver the smart home success HomePod never did](https://appleinsider.com/articles/26/12/24/how-homeview-could-deliver-the-smart-home-success-homepod-never-did?utm_source=rss)
- - [Today’s NYT Mini Crossword Answers for Thursday, Dec. 24](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-24-2026/)<!-- TECH:END -->
+ - [SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261224/p24#a261224p24)
+ - [Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &lpar;Benjamin Oreskes/New York Times&rpar;](https://www.techmeme.com/261224/p23#a261224p23)
+ - [Pebble adds support for watch face plugins; new calling and texting features are next](https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
