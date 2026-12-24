@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level &lpar;Abigail Tobias/Financial Times&rpar;](https://www.techmeme.com/261224/p12#a261224p12)
- - [How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261224/p11#a261224p11)
- - [A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale &lpar;Anthropic&rpar;](https://www.techmeme.com/261224/p10#a261224p10)<!-- TECH:END -->
+ - [Someone got macOS running on an Oppo tablet](https://appleinsider.com/articles/26/12/24/someone-got-macos-running-on-an-oppo-tablet?utm_source=rss)
+ - [How HomeView could deliver the smart home success HomePod never did](https://appleinsider.com/articles/26/12/24/how-homeview-could-deliver-the-smart-home-success-homepod-never-did?utm_source=rss)
+ - [Today’s NYT Mini Crossword Answers for Thursday, Dec. 24](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-24-2026/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
