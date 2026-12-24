@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How to use SteamCMD to install game servers using macOS Terminal](https://appleinsider.com/inside/macos/tips/how-to-use-steamcmd-to-install-game-servers-using-macos-terminal?utm_source=rss)
- - [YouTube users report endless buffering and painfully low video quality](https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/)
- - [The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)<!-- TECH:END -->
+ - [Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG&#39;s November 2025 lawsuit alleging it misrepresented its safety measures &lpar;Alejandro Serrano/The Texas Tribune&rpar;](https://www.techmeme.com/261223/p37#a261223p37)
+ - [Alexa Tablet 12 Pro review: Great for media, less so for work](https://appleinsider.com/articles/26/12/24/alexa-tablet-12-pro-review-great-for-media-less-so-for-work?utm_source=rss)
+ - [Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
