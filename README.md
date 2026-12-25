@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [METR&#39;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &lpar;Ajeya Cotra/@ajeya_cotra&rpar;](https://www.techmeme.com/261224/p25#a261224p25)
- - [Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 25, #2015](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/)<!-- TECH:END -->
+ - [How Supermicro, one of Nvidia&#39;s oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling &lpar;New York Times&rpar;](https://www.techmeme.com/261225/p1#a261225p1)
+ - [Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&#39;s $500B Ohio data center falls behind schedule &lpar;Bloomberg&rpar;](https://www.techmeme.com/261224/p27#a261224p27)
+ - [Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&#39;re benefitting from their content without sharing the benefits&lpar;$&rpar;&quot; &lpar;Dominic Preston/The Verge&rpar;](https://www.techmeme.com/261224/p26#a261224p26)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
