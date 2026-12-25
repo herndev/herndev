@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Social battery: 0%. Gaming battery: 100%. \ud83c\udfae Your Christmas survival starts with the Predator Atlas 8](http://9gag.com/gag/amWXx4V)
- - ⏩ [All answers are welcome](http://9gag.com/gag/avW0vmn)
- - 👉 [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)<!-- MEMES:END -->
+ - 💣 [Wall baby needs a name](http://9gag.com/gag/a3GY8mQ)
+ - ⏩ [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)
+ - 👉 [Wall baby needs a name](http://9gag.com/gag/a3GY8mQ)<!-- MEMES:END -->
 
 ---
 
