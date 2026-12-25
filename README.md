@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How to get started with the new iPhone you got for Christmas](https://appleinsider.com/inside/iphone/tips/how-to-get-started-with-the-new-iphone-you-got-for-christmas?utm_source=rss)
- - [Coinbase says attackers exploited a bug to steal a &quot;small amount&quot; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals &lpar;Helen Partz/Cointelegraph&rpar;](https://www.techmeme.com/261225/p9#a261225p9)
- - [China threatens &quot;resolute countermeasures&quot; if Trump signs the chip controls bill; Trump earlier played down risks, saying &quot;China and I have a good relationship&quot; &lpar;Reuters&rpar;](https://www.techmeme.com/261225/p8#a261225p8)<!-- TECH:END -->
+ - [Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261225/p12#a261225p12)
+ - [China&#39;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &lpar;Financial Times&rpar;](https://www.techmeme.com/261225/p11#a261225p11)
+ - [Sources: Amazon is in talks to connect with OpenAI&#39;s and Meta&#39;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions &lpar;Rafe Rosner-Uddin/Financial Times&rpar;](https://www.techmeme.com/261225/p10#a261225p10)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
