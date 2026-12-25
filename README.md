@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Wall baby needs a name](http://9gag.com/gag/a3GY8mQ)
- - ⏩ [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)
- - 👉 [Wall baby needs a name](http://9gag.com/gag/a3GY8mQ)<!-- MEMES:END -->
+ - 💣 [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)
+ - ⏩ [Must resist temptation](http://9gag.com/gag/ayq5YQq)
+ - 👉 [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)<!-- MEMES:END -->
 
 ---
 
