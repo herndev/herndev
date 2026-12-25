@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261224/p24#a261224p24)
- - [Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &lpar;Benjamin Oreskes/New York Times&rpar;](https://www.techmeme.com/261224/p23#a261224p23)
- - [Pebble adds support for watch face plugins; new calling and texting features are next](https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/)<!-- TECH:END -->
+ - [METR&#39;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &lpar;Ajeya Cotra/@ajeya_cotra&rpar;](https://www.techmeme.com/261224/p25#a261224p25)
+ - [Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 25, #2015](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
