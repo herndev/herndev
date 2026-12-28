@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford](https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/)
- - [A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns &lpar;Fang Wu/@wufang40615703&rpar;](https://www.techmeme.com/261225/p14#a261225p14)
- - [Is Apple One still worth it in 2027? We did the math.](https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss)<!-- TECH:END -->
+ - [Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296](https://www.cnet.com/tech/gaming/odays-nyt-connections-hints-answers-december-28-puzzle-1296/)
+ - [Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing &lpar;Katie Silver/BBC&rpar;](https://www.techmeme.com/261227/p18#a261227p18)
+ - [From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone](https://www.androidauthority.com/google-pixel-internal-wallpapers-all-generations-3749988/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
