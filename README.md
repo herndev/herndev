@@ -47,8 +47,8 @@
 
 <!-- MEMES:START -->
  - 💣 [Gamers always see bonus playtime. Turn every spare moment into game time with the Predator Atlas 8.](http://9gag.com/gag/aBZKoqx)
- - ⏩ [The future is now, old man](http://9gag.com/gag/ae4NdGQ)
- - 👉 [The Core Memory He Didn&#39;t Know He Was Making.](http://9gag.com/gag/a17Aw2Y)<!-- MEMES:END -->
+ - ⏩ [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
+ - 👉 [The future is now, old man](http://9gag.com/gag/ae4NdGQ)<!-- MEMES:END -->
 
 ---
 
