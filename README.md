@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Who wins the catfight](http://9gag.com/gag/ae4NmXm)
- - ⏩ [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)
- - 👉 [Must resist temptation](http://9gag.com/gag/ayq5YQq)<!-- MEMES:END -->
+ - 💣 [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
+ - ⏩ [X-mas](http://9gag.com/gag/ayq5YYq)
+ - 👉 [Sea Urchins in hats?](http://9gag.com/gag/aPxv11G)<!-- MEMES:END -->
 
 ---
 
