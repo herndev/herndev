@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
- - ⏩ [X-mas](http://9gag.com/gag/ayq5YYq)
- - 👉 [Sea Urchins in hats?](http://9gag.com/gag/aPxv11G)<!-- MEMES:END -->
+ - 💣 [Gamers always see bonus playtime. Turn every spare moment into game time with the Predator Atlas 8.](http://9gag.com/gag/aBZKoqx)
+ - ⏩ [The future is now, old man](http://9gag.com/gag/ae4NdGQ)
+ - 👉 [The Core Memory He Didn&#39;t Know He Was Making.](http://9gag.com/gag/a17Aw2Y)<!-- MEMES:END -->
 
 ---
 
