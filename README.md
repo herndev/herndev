@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296](https://www.cnet.com/tech/gaming/odays-nyt-connections-hints-answers-december-28-puzzle-1296/)
- - [Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing &lpar;Katie Silver/BBC&rpar;](https://www.techmeme.com/261227/p18#a261227p18)
- - [From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone](https://www.androidauthority.com/google-pixel-internal-wallpapers-all-generations-3749988/)<!-- TECH:END -->
+ - [Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs](https://www.androidauthority.com/motorola-phone-motherboard-failure-3750155/)
+ - [A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor &lpar;Elisabeth Rosenthal/Washington Post&rpar;](https://www.techmeme.com/261228/p12#a261228p12)
+ - [Samsung’s Galaxy Watch Ultra 2 Is Ready for Scuba Diving](https://www.cnet.com/tech/mobile/samsungs-galaxy-watch-ultra-2-scuba-diving-mares-availability/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
