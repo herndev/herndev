@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs](https://www.androidauthority.com/motorola-phone-motherboard-failure-3750155/)
- - [A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor &lpar;Elisabeth Rosenthal/Washington Post&rpar;](https://www.techmeme.com/261228/p12#a261228p12)
- - [Samsung’s Galaxy Watch Ultra 2 Is Ready for Scuba Diving](https://www.cnet.com/tech/mobile/samsungs-galaxy-watch-ultra-2-scuba-diving-mares-availability/)<!-- TECH:END -->
+ - [Moto Razr Flex 27 teaser takes a jab at the iPhone Duo with a giant apple](https://www.androidauthority.com/razr-flex-apple-3750346/)
+ - [ChatGPT could take its Spotify integration a step further with full music playback](https://www.androidauthority.com/chatgpt-spotify-built-in-music-player-3750349/)
+ - [A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’](https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
