@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Gamers always see bonus playtime. Turn every spare moment into game time with the Predator Atlas 8.](http://9gag.com/gag/aBZKoqx)
- - ⏩ [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
- - 👉 [The future is now, old man](http://9gag.com/gag/ae4NdGQ)<!-- MEMES:END -->
+ - 💣 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
+ - ⏩ [Ok class, what was his first mistake?](http://9gag.com/gag/aAQYN9g)
+ - 👉 [Go sports](http://9gag.com/gag/ayq5VDW)<!-- MEMES:END -->
 
 ---
 
