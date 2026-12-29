@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
- - ⏩ [Ok class, what was his first mistake?](http://9gag.com/gag/aAQYN9g)
- - 👉 [Go sports](http://9gag.com/gag/ayq5VDW)<!-- MEMES:END -->
+ - 💣 [Do you consider her beautiful?](http://9gag.com/gag/a6DweXN)
+ - ⏩ [Go sports](http://9gag.com/gag/ayq5VDW)
+ - 👉 [Do you consider her beautiful?](http://9gag.com/gag/a6DweXN)<!-- MEMES:END -->
 
 ---
 
