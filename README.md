@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [HONOR’s answer to the HUAWEI Pura X View could have a screen on both sides](https://www.androidauthority.com/honor-800-wide-screen-phone-rear-display-3750445/)
- - [Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A &lpar;Kane Wu/Reuters&rpar;](https://www.techmeme.com/261228/p24#a261228p24)
- - [Dolphin’s latest update fixes broken graphics and adds hotkey support](https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/)<!-- TECH:END -->
+ - [The Catch App Wants to Help You Find the Right Time to Call Your Friends and Family](https://www.cnet.com/tech/mobile/catch-app-helps-find-right-time-to-call-friends-family/)
+ - [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review)
+ - [A new app wants to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
