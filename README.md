@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Catch App Wants to Help You Find the Right Time to Call Your Friends and Family](https://www.cnet.com/tech/mobile/catch-app-helps-find-right-time-to-call-friends-family/)
- - [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review)
- - [A new app wants to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks)<!-- TECH:END -->
+ - [What New Reports Tell Us About Apple’s 2027 iPhone Lineup](https://www.cnet.com/tech/mobile/iphone-2027-details/)
+ - [At an event this summer, Alexandr Wang said AI will create &quot;incredible abundance&quot;, build better businesses than humans, show &quot;capitalism is a false aim&quot;, more &lpar;Cade Metz/New York Times&rpar;](https://www.techmeme.com/261229/p18#a261229p18)
+ - [Your PlayStation Data May Be Training Sony’s AI](https://www.cnet.com/tech/gaming/playstation-data-training-sony-ai/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
