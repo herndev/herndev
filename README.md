@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Moto Razr Flex 27 teaser takes a jab at the iPhone Duo with a giant apple](https://www.androidauthority.com/razr-flex-apple-3750346/)
- - [ChatGPT could take its Spotify integration a step further with full music playback](https://www.androidauthority.com/chatgpt-spotify-built-in-music-player-3750349/)
- - [A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’](https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/)<!-- TECH:END -->
+ - [HONOR’s answer to the HUAWEI Pura X View could have a screen on both sides](https://www.androidauthority.com/honor-800-wide-screen-phone-rear-display-3750445/)
+ - [Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A &lpar;Kane Wu/Reuters&rpar;](https://www.techmeme.com/261228/p24#a261228p24)
+ - [Dolphin’s latest update fixes broken graphics and adds hotkey support](https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
