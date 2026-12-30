@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Filing: SK Hynix plans to spend ~$7B over two years on ASML&#39;s DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 &lpar;Mark Anderson/Bloomberg&rpar;](https://www.techmeme.com/261230/p13#a261230p13)
- - [AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an &quot;intelligence takeoff,&quot; open-weight models fall behind, and more &lpar;Mustafa Suleyman/@mustafasuleyman&rpar;](https://www.techmeme.com/261230/p12#a261230p12)
- - [DroidDeck quietly became the easiest way to find and install Android ports of PC games](https://www.androidauthority.com/droiddeck-recomps-tab-3750861/)<!-- TECH:END -->
+ - [Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update](https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/)
+ - [Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual&#39;s death &lpar;Cassandra Dumay/Politico&rpar;](https://www.techmeme.com/261230/p28#a261230p28)
+ - [Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed](https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
