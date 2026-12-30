@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 30, #828](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-30-puzzle-828/)
- - [Smugglers detail schemes to get Nvidia chips into China, including a seller&#39;s pitch to set fire to a South Korean data center and report the chips destroyed &lpar;The Information&rpar;](https://www.techmeme.com/261229/p25#a261229p25)<!-- TECH:END -->
+ - [Filing: SK Hynix plans to spend ~$7B over two years on ASML&#39;s DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 &lpar;Mark Anderson/Bloomberg&rpar;](https://www.techmeme.com/261230/p13#a261230p13)
+ - [AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an &quot;intelligence takeoff,&quot; open-weight models fall behind, and more &lpar;Mustafa Suleyman/@mustafasuleyman&rpar;](https://www.techmeme.com/261230/p12#a261230p12)
+ - [DroidDeck quietly became the easiest way to find and install Android ports of PC games](https://www.androidauthority.com/droiddeck-recomps-tab-3750861/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
