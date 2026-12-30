@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Do you consider her beautiful?](http://9gag.com/gag/a6DweXN)
- - ⏩ [Go sports](http://9gag.com/gag/ayq5VDW)
- - 👉 [Do you consider her beautiful?](http://9gag.com/gag/a6DweXN)<!-- MEMES:END -->
+ - 💣 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)
+ - ⏩ [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
+ - 👉 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)<!-- MEMES:END -->
 
 ---
 
