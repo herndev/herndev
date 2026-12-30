@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update](https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/)
- - [Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual&#39;s death &lpar;Cassandra Dumay/Politico&rpar;](https://www.techmeme.com/261230/p28#a261230p28)
- - [Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed](https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/)<!-- TECH:END -->
+ - [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
+ - [Rave might stream porn, but a court says it isn&#39;t malware](https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss)
+ - [The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards &lpar;Raphael Satter/Reuters&rpar;](https://www.techmeme.com/261230/p32#a261230p32)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
