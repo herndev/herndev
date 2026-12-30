@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [What New Reports Tell Us About Apple’s 2027 iPhone Lineup](https://www.cnet.com/tech/mobile/iphone-2027-details/)
- - [At an event this summer, Alexandr Wang said AI will create &quot;incredible abundance&quot;, build better businesses than humans, show &quot;capitalism is a false aim&quot;, more &lpar;Cade Metz/New York Times&rpar;](https://www.techmeme.com/261229/p18#a261229p18)
- - [Your PlayStation Data May Be Training Sony’s AI](https://www.cnet.com/tech/gaming/playstation-data-training-sony-ai/)<!-- TECH:END -->
+ - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 30, #828](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-30-puzzle-828/)
+ - [Smugglers detail schemes to get Nvidia chips into China, including a seller&#39;s pitch to set fire to a South Korean data center and report the chips destroyed &lpar;The Information&rpar;](https://www.techmeme.com/261229/p25#a261229p25)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
