@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)
- - ⏩ [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
- - 👉 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)<!-- MEMES:END -->
+ - 💣 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
+ - ⏩ [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 👉 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)<!-- MEMES:END -->
 
 ---
 
