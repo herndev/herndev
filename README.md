@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Razer Basilisk V4 Pro Review: Excellent for Work and Play](https://www.wired.com/review/razer-basilisk-v4-pro/)
- - [Best Air Purifier of 2027: Tested Picks for Every Room](https://www.wired.com/story/best-air-purifiers/)
- - [37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products &lpar;Marcus Mendes/9to5Mac&rpar;](https://www.techmeme.com/261231/p8#a261231p8)<!-- TECH:END -->
+ - [Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27](https://www.cnet.com/tech/services-and-software/turn-off-apple-intelligence-siri-ai/)
+ - [xAI co-founder Igor Babuschkin&#39;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window &lpar;River AI&rpar;](https://www.techmeme.com/261231/p14#a261231p14)
+ - [‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January](https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
