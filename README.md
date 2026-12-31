@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)
- - [US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs&#39; findings and urge immediate mitigation &lpar;David DiMolfetta/Nextgov/FCW&rpar;](https://www.techmeme.com/261230/p35#a261230p35)
- - [A US federal judge rejects Google, Meta, and TikTok&#39;s bid to block a California law limiting addictive features for under-16s set to take effect on January 1 &lpar;Jonathan Stempel/Reuters&rpar;](https://www.techmeme.com/261230/p34#a261230p34)<!-- TECH:END -->
+ - [Razer Basilisk V4 Pro Review: Excellent for Work and Play](https://www.wired.com/review/razer-basilisk-v4-pro/)
+ - [Best Air Purifier of 2027: Tested Picks for Every Room](https://www.wired.com/story/best-air-purifiers/)
+ - [37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products &lpar;Marcus Mendes/9to5Mac&rpar;](https://www.techmeme.com/261231/p8#a261231p8)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
