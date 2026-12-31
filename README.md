@@ -47,8 +47,8 @@
 
 <!-- MEMES:START -->
  - 💣 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
- - ⏩ [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
- - 👉 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
+ - ⏩ [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 👉 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)<!-- MEMES:END -->
 
 ---
 
