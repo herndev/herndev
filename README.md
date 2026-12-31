@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
- - [Rave might stream porn, but a court says it isn&#39;t malware](https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss)
- - [The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards &lpar;Raphael Satter/Reuters&rpar;](https://www.techmeme.com/261230/p32#a261230p32)<!-- TECH:END -->
+ - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)
+ - [US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs&#39; findings and urge immediate mitigation &lpar;David DiMolfetta/Nextgov/FCW&rpar;](https://www.techmeme.com/261230/p35#a261230p35)
+ - [A US federal judge rejects Google, Meta, and TikTok&#39;s bid to block a California law limiting addictive features for under-16s set to take effect on January 1 &lpar;Jonathan Stempel/Reuters&rpar;](https://www.techmeme.com/261230/p34#a261230p34)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
