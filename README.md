@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27](https://www.cnet.com/tech/services-and-software/turn-off-apple-intelligence-siri-ai/)
- - [xAI co-founder Igor Babuschkin&#39;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window &lpar;River AI&rpar;](https://www.techmeme.com/261231/p14#a261231p14)
- - [‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January](https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/)<!-- TECH:END -->
+ - [How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit &lpar;Bloomberg&rpar;](https://www.techmeme.com/261231/p24#a261231p24)
+ - [Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation &lpar;John Koetsier/Forbes&rpar;](https://www.techmeme.com/261231/p23#a261231p23)
+ - [Happy New Year from all of us here at AppleInsider](https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
