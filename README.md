@@ -46,9 +46,9 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
+ - 💣 [Educational](http://9gag.com/gag/aRLQd8q)
  - ⏩ [That would be awkward](http://9gag.com/gag/a3GYDY8)
- - 👉 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)<!-- MEMES:END -->
+ - 👉 [Educational](http://9gag.com/gag/aRLQd8q)<!-- MEMES:END -->
 
 ---
 
