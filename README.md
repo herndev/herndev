@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Many longtime skeptics now say AI can create new ideas, like &quot;tensor geometry&quot;, which OpenAI&#39;s agents used to solve the Riemann hypothesis and other problems &lpar;Cade Metz/New York Times&rpar;](https://www.techmeme.com/270101/p4#a270101p4)
- - [Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years &lpar;Collin Binkley/Associated Press&rpar;](https://www.techmeme.com/270101/p3#a270101p3)
- - [30% Off Canon Promo Codes | January 2026](https://www.wired.com/story/canon-promo-code/)<!-- TECH:END -->
+ - [What happens when you disable System Integrity Protection on a Mac](https://appleinsider.com/articles/27/01/01/what-happens-when-you-disable-system-integrity-protection-on-a-mac?utm_source=rss)
+ - [Apple&#39;s M5 MacBook Air drops to $999, save up to $299 for 2027](https://appleinsider.com/articles/27/01/01/apples-m5-macbook-air-drops-to-999-save-up-to-299-for-2027?utm_source=rss)
+ - [Unofficial eGPU support for Apple Silicon Macs has arrived, with caveats](https://appleinsider.com/articles/27/01/01/unofficial-egpu-support-for-apple-silicon-macs-has-arrived-with-caveats?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
