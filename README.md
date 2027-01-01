@@ -46,8 +46,8 @@
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 💣 [Educational](http://9gag.com/gag/aRLQd8q)
- - ⏩ [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 💣 [What would it be?](http://9gag.com/gag/aoWz7MA)
+ - ⏩ [It&#39;s almost midnight.](http://9gag.com/gag/avW0jgO)
  - 👉 [Educational](http://9gag.com/gag/aRLQd8q)<!-- MEMES:END -->
 
 ---
