@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [What happens when you disable System Integrity Protection on a Mac](https://appleinsider.com/articles/27/01/01/what-happens-when-you-disable-system-integrity-protection-on-a-mac?utm_source=rss)
- - [Apple&#39;s M5 MacBook Air drops to $999, save up to $299 for 2027](https://appleinsider.com/articles/27/01/01/apples-m5-macbook-air-drops-to-999-save-up-to-299-for-2027?utm_source=rss)
- - [Unofficial eGPU support for Apple Silicon Macs has arrived, with caveats](https://appleinsider.com/articles/27/01/01/unofficial-egpu-support-for-apple-silicon-macs-has-arrived-with-caveats?utm_source=rss)<!-- TECH:END -->
+ - [PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/270101/p14#a270101p14)
+ - [Today’s NYT Wordle Hints, Answer and Help for Saturday, Jan. 2, #2023](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/)
+ - [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
