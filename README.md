@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit &lpar;Bloomberg&rpar;](https://www.techmeme.com/261231/p24#a261231p24)
- - [Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation &lpar;John Koetsier/Forbes&rpar;](https://www.techmeme.com/261231/p23#a261231p23)
- - [Happy New Year from all of us here at AppleInsider](https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss)<!-- TECH:END -->
+ - [Many longtime skeptics now say AI can create new ideas, like &quot;tensor geometry&quot;, which OpenAI&#39;s agents used to solve the Riemann hypothesis and other problems &lpar;Cade Metz/New York Times&rpar;](https://www.techmeme.com/270101/p4#a270101p4)
+ - [Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years &lpar;Collin Binkley/Associated Press&rpar;](https://www.techmeme.com/270101/p3#a270101p3)
+ - [30% Off Canon Promo Codes | January 2026](https://www.wired.com/story/canon-promo-code/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
