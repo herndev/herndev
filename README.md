@@ -39,9 +39,9 @@
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/270101/p14#a270101p14)
- - [Today’s NYT Wordle Hints, Answer and Help for Saturday, Jan. 2, #2023](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/)
- - [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)<!-- TECH:END -->
+ - [Google quietly hikes Pixel 11 prices by up to $350!](https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/)
+ - [How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media &lpar;Erika Kinetz/Associated Press&rpar;](https://www.techmeme.com/270101/p16#a270101p16)
+ - [China&#39;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks &lpar;The Guardian&rpar;](https://www.techmeme.com/270101/p15#a270101p15)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 
